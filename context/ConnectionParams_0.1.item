@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_cc2H0NxVEe6FvbgX2CspqQ" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_CjtxMNxWEe6FvbgX2CspqQ" comment="" name="ServerName" prompt="ServerName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="localhost"/>
+  <contextParameter xmi:id="_CjtxMdxWEe6FvbgX2CspqQ" comment="" name="database" prompt="database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Ventes_DB"/>
+  <contextParameter xmi:id="_CjtxMtxWEe6FvbgX2CspqQ" comment="" name="port1" prompt="port1?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="5432"/>
+  <contextParameter xmi:id="_CjtxM9xWEe6FvbgX2CspqQ" comment="" name="schema_param" prompt="schema_param?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="PARAMS_LOG"/>
+  <contextParameter xmi:id="_CjtxNNxWEe6FvbgX2CspqQ" comment="" name="utilisateur" prompt="utilisateur?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="postgres"/>
+  <contextParameter xmi:id="_CjtxNdxWEe6FvbgX2CspqQ" comment="" name="password" prompt="password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:n5KNOmbpBliFSkmTTNDiR5vWnHWqjZXDrqmIKZrN7l+7shPp4A=="/>
+  <contextParameter xmi:id="_4LgM8OFHEe68KpYo9Fq9lA" comment="" name="Parametre_sup" prompt="Parametre_sup?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+</talendfile:ContextType>

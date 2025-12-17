@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_nwDxYOFLEe6Aw8tIGdBCzw" name="repository.metadataGenericSchema" dataPackage="_nwDxYeFLEe6Aw8tIGdBCzw"/>
+  <TalendMetadata:GenericPackage xmi:id="_nwDxYeFLEe6Aw8tIGdBCzw" name="repository.metadataGenericSchema" dataManager="_nwDxYOFLEe6Aw8tIGdBCzw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_nwDxYuFLEe6Aw8tIGdBCzw" id="_Rh0NkOFLEe6Aw8tIGdBCzw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_nwDxY-FLEe6Aw8tIGdBCzw" name="CD_PRODUIT" label="CD_PRODUIT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_nwDxZOFLEe6Aw8tIGdBCzw" name="NOM_PRODUIT" label="NOM_PRODUIT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_nwDxZeFLEe6Aw8tIGdBCzw" name="PRIX_ACHAT_PRODUIT" label="PRIX_ACHAT_PRODUIT" length="-1" talendType="id_BigDecimal"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_nwDxZuFLEe6Aw8tIGdBCzw" name="PRIX_VENTE_PRODUIT" label="PRIX_VENTE_PRODUIT" length="-1" talendType="id_BigDecimal"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_nwDxZ-FLEe6Aw8tIGdBCzw" name="CD_SOUS_CATEGORIE" label="CD_SOUS_CATEGORIE" talendType="id_String"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

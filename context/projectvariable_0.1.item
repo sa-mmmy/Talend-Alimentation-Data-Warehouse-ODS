@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_-9h4MNxWEe6FvbgX2CspqQ" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_-9h4MdxWEe6FvbgX2CspqQ" comment="" name="projectFolder" prompt="projectFolder?" promptNeeded="false" repositoryContextId="built-in" type="id_Directory" value="C:\PROJET_TALEND\ICOMMERCE\"/>
+  <contextParameter xmi:id="_-9h4MtxWEe6FvbgX2CspqQ" comment="" name="Fieldseparator" prompt="Fieldseparator?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="|"/>
+  <contextParameter xmi:id="_-9h4M9xWEe6FvbgX2CspqQ" comment="" name="encodage" prompt="encodage?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="UTF-8"/>
+</talendfile:ContextType>

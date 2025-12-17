@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
+  <TalendMetadata:DatabaseConnection xmi:id="_Pcr0cOFIEe68KpYo9Fq9lA" name="PARAMS_LOG" id="_H--FsOFIEe68KpYo9Fq9lA" label="PARAMS_LOG" dataPackage="_PdfFsOFIEe68KpYo9Fq9lA" contextName="Default" DatabaseType="PostgreSQL" DriverJarPath="" DriverClass="org.postgresql.Driver" URL="jdbc:postgresql://localhost:5432/Ventes_DB?" dbVersionString="V9_X" Port="5432" Username="postgres" Password="enc:system.encryption.key.v1:IjWtmNmdBtJfhiCa/q+hHJwO74CvljsP93T0MnfC0meQ7T8qjw==" ServerName="localhost" DatasourceName="" FileFieldName="" SID="Ventes_DB" SqlSynthax="" StringQuote="" NullChar="" DbmsId="postgres_id" ProductId="POSTGRESQL" DBRootPath="" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="PARAMS_LOG">
+    <taggedValue xmi:id="_Pcr0ceFIEe68KpYo9Fq9lA" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_Pc0-YOFIEe68KpYo9Fq9lA" tag="package filter" value=""/>
+    <taggedValue xmi:id="_Pc0-YeFIEe68KpYo9Fq9lA" tag="Status" value=""/>
+    <taggedValue xmi:id="_Pc0-YuFIEe68KpYo9Fq9lA" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_Pc0-Y-FIEe68KpYo9Fq9lA" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_Pc0-ZOFIEe68KpYo9Fq9lA" tag="Description" value=""/>
+    <taggedValue xmi:id="_Pc0-ZeFIEe68KpYo9Fq9lA" tag="Author" value=""/>
+    <taggedValue xmi:id="_Pc0-ZuFIEe68KpYo9Fq9lA" tag="otherParameter"/>
+    <taggedValue xmi:id="_PdJHcOFIEe68KpYo9Fq9lA" tag="DB ProductName" value="PostgreSQL"/>
+    <taggedValue xmi:id="_PdJHceFIEe68KpYo9Fq9lA" tag="DB ProductVersion" value="14.11"/>
+    <taggedValue xmi:id="_PdJHcuFIEe68KpYo9Fq9lA" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_Pcr0cuFIEe68KpYo9Fq9lA" key="CONN_PARA_KEY_USERNAME" value="postgres"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_PdfFsOFIEe68KpYo9Fq9lA" name="Ventes_DB" dataManager="_Pcr0cOFIEe68KpYo9Fq9lA">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_PdfFseFIEe68KpYo9Fq9lA" name="PARAMS_LOG">
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_Tcf48OFIEe68KpYo9Fq9lA" name="CONTEXTE" id="_TcfR4OFIEe68KpYo9Fq9lA" label="CONTEXTE" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_Tcf48eFIEe68KpYo9Fq9lA" name="key" label="key" length="100" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
+          <taggedValue xmi:id="_Tcf48uFIEe68KpYo9Fq9lA" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_Tcf48-FIEe68KpYo9Fq9lA" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_Tcf49OFIEe68KpYo9Fq9lA" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_Tcf49eFIEe68KpYo9Fq9lA" name="value" label="value" length="255" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_Tcf49uFIEe68KpYo9Fq9lA" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_Tcf49-FIEe68KpYo9Fq9lA" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_Tcf4-OFIEe68KpYo9Fq9lA" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+    </ownedElement>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>

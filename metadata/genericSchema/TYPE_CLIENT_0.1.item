@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="__q094OFKEe6Aw8tIGdBCzw" name="repository.metadataGenericSchema" dataPackage="__q094eFKEe6Aw8tIGdBCzw"/>
+  <TalendMetadata:GenericPackage xmi:id="__q094eFKEe6Aw8tIGdBCzw" name="repository.metadataGenericSchema" dataManager="__q094OFKEe6Aw8tIGdBCzw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="__q094uFKEe6Aw8tIGdBCzw" id="_2GA_wOFKEe6Aw8tIGdBCzw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="__q1k8OFKEe6Aw8tIGdBCzw" name="CD_TYPE_CLIENT" label="CD_TYPE_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="__q1k8eFKEe6Aw8tIGdBCzw" name="LB_TYPE_CLIENT" label="LB_TYPE_CLIENT" talendType="id_String"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>
